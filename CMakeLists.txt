@@ -9,8 +9,14 @@ FetchContent_Declare(
   GIT_TAG           cpp14
 )
 
+FetchContent_Declare(
+  boost
+  GIT_REPOSITORY    https://github.com/boostorg/boost
+)
+
 FetchContent_MakeAvailable(
     boost-ext-di
+    boost
 )
 
 subdirs(
