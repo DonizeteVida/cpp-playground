@@ -19,7 +19,5 @@ FetchContent_MakeAvailable(
     boost
 )
 
-subdirs(
-    c++11
-    c++14
-)
+add_subdirectory(c++11)
+add_subdirectory(c++14)
